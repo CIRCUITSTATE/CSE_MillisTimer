@@ -5,8 +5,8 @@
 
 //==============================================================================//
 
-millisTimer helloTimer (3000);
-millisTimer serialTimer (10);
+CSE_MillisTimer helloTimer (3000);
+CSE_MillisTimer serialTimer (10);
 
 //==============================================================================//
 
